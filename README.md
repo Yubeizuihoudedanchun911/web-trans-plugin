@@ -66,3 +66,7 @@ node tests/unit.test.js
 - 页面没有译文：确认当前页面允许扩展 content script 注入，并刷新页面后重试。
 - API 请求失败：检查 Base URL、模型名、API Key 和服务额度。
 - 译文重复：点击“清除译文”后重新翻译。
+
+## License
+
+MIT
