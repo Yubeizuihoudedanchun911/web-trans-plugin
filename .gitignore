@@ -1,0 +1,5 @@
+.DS_Store
+.weaver/
+docs/superpowers/
+src/.weaver/
+tests/.weaver/

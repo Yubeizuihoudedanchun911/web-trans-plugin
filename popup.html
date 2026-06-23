@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bilingual Web Translator</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="header">
+        <div>
+          <h1>双语网页翻译</h1>
+          <p>保留原文，邻近显示译文</p>
+        </div>
+      </header>
+
+      <label class="field">
+        <span>API Key</span>
+        <input id="apiKey" type="password" autocomplete="off" placeholder="sk-...">
+      </label>
+
+      <label class="field">
+        <span>Base URL</span>
+        <input id="baseUrl" type="url" placeholder="https://api.openai.com/v1">
+      </label>
+
+      <label class="field">
+        <span>模型</span>
+        <input id="model" type="text" placeholder="gpt-4o-mini">
+      </label>
+
+      <div class="grid">
+        <label class="field">
+          <span>源语言</span>
+          <input id="sourceLanguage" type="text" placeholder="auto">
+        </label>
+
+        <label class="field">
+          <span>目标语言</span>
+          <input id="targetLanguage" type="text" placeholder="zh-CN">
+        </label>
+      </div>
+
+      <label class="toggle">
+        <input id="autoTranslate" type="checkbox">
+        <span>打开网页后自动翻译</span>
+      </label>
+
+      <p class="privacy">翻译会把当前页面中被选中的文本发送到你配置的 OpenAI-compatible 接口。</p>
+
+      <div class="actions">
+        <button id="saveSettings" type="button">保存设置</button>
+        <button id="translatePage" type="button" class="primary">翻译当前页</button>
+        <button id="clearTranslations" type="button">清除译文</button>
+      </div>
+
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+    </main>
+
+    <script src="src/config.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
